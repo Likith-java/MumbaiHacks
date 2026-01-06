@@ -1,0 +1,4 @@
+{
+  "name": "MumbaiHacks ML Dashboard",
+  "description": "A dashboard to monitor ML model accuracy and the status of various agents (Ingest, Predict, Reason, Coordinator) in the MumbaiHacks ML + 3 Agents system. Features a responsive design and interactive controls."
+}
